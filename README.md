@@ -1,28 +1,14 @@
-# Awesome-CI-CD-Pipeline-Observability
-
-## Top CI/CD Pipeline Observability Tools Ecosystem
-
-
-
-
-
 <div align="center">
 
+<img src="assets/banner.svg" alt="Awesome CI/CD Pipeline Observability Banner" width="100%"/>
 
+<br/><br/>
 
-<a href="https://github.com"><img src="https://shields.io" alt="Awesome"/></a><a href="https://discord.gg"><img src="https://shields.io" alt="Discord" /></a>
-
-[![GitHub_Stars](https://shields.io)](https://github.com)
-
-[![GitHub Forks](https://shields.io)](https://github.com)
-
-[![Contributions Welcome](https://shields.io)](CONTRIBUTING.md)
-
-[![License: MIT](https://shields.io)](LICENSE)
-
-<a href="https://github.com"><img alt="GitHub followers" src="https://shields.io" /></a>
-
-
+<a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a><a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+[![GitHub Stars](https://img.shields.io/github/stars/ishandutta2007/Awesome-CI-CD-Pipeline-Observability?style=for-the-badge&color=gold)](https://github.com/ishandutta2007/Awesome-CI-CD-Pipeline-Observability/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-CI-CD-Pipeline-Observability?style=for-the-badge&color=blue)](https://github.com/ishandutta2007/Awesome-CI-CD-Pipeline-Observability/network/members)
+[![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=for-the-badge)](CONTRIBUTING.md)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
 
 </div>
 
@@ -116,7 +102,7 @@ This repository tracks the modern CI/CD pipeline observability stack across two 
 
 
 
-> The global CI/CD tools market is valued at approximately **$13.2 billion** in 2026 and is projected to exceed **$22.9 billion by 2033** (**8.2% CAGR**), alongside a rapidly expanding **Software Engineering Intelligence (SEI)** and CI observability segment. Observability leaders (**Datadog CI Visibility**, **Honeycomb**) and native CI platforms (**GitHub Actions Insights**, **CircleCI Insights**) provide deep step-level flamegraphs and test optimization, developer productivity platforms (**Jellyfish**, **LinearB**, **Swarmia**, **Sleuth**, **Trunk.io**, **BuildPulse**) tackle flaky tests and PR flow, and open-source stacks (**SigNoz**, **Grafana**, **Apache DevLake**, **Middleware**, **OpenTelemetry**) enable vendor-neutral pipeline telemetry.
+> The global CI/CD tools market is valued at approximately **$13.2 billion** in 2026 and is projected to exceed **$22.9 billion by 2033** (**8.2% CAGR**), alongside a rapidly expanding **Software Engineering Intelligence (SEI)** and CI observability segment. The sector is **moderately fragmented** rather than winner-take-all: observability leaders (**Datadog CI Visibility**, **Honeycomb**) and native CI platforms (**GitHub Actions Insights**, **CircleCI Insights**) provide deep step-level flamegraphs and test optimization, developer productivity platforms (**Jellyfish**, **LinearB**, **Swarmia**, **Sleuth**, **Trunk.io**) tackle flaky tests and PR flow, and open-source stacks (**SigNoz**, **Grafana**, **Apache DevLake**, **Middleware**, **OpenTelemetry**) enable vendor-neutral pipeline telemetry.
 
 
 
@@ -153,3 +139,33 @@ Below is a detailed comparison of commercial CI/CD Pipeline Observability, Flaky
 | **[Sleuth](https://sleuth.io)** | **~$100M+ Est. Valuation** ($24M+ raised, Series A) | 🕵️ Deployment-centric DORA metrics and change-failure tracking platform monitoring every deploy across CI/CD and production health. | GitHub Actions, CircleCI, Jenkins, GitLab, Buildkite, Datadog, PagerDuty, Sentry | **~$25–$45/contributor/month** (Team & Enterprise tiers based on active contributors) | **Permanent Free Tier**: Free tier for small teams/open-source + **14-day free trial** |
 
 | **[Trunk.io](https://trunk.io)** | **~$100M+ Est. Valuation** ($25M+ raised, Series A; a16z backed) | 🪵 Developer experience suite featuring **Flaky Tests** analytics/quarantine, impact-aware **Merge Queue**, and unified **Check** linting. | GitHub, GitHub Actions, CircleCI, Jenkins, Buildkite, GitLab, JUnit/Bazel | **$25/contributor/month** (Flaky Tests / Merge Queue tiers; Enterprise custom) | **Permanent Free Tier**: Free for public open-source repos + **14-day free trial** for private teams |
+
+---
+
+## 🛠️ Open-Source GitHub Projects
+
+### Top Open-Source Repositories (Ranked by Stars)
+
+| Repository & Stars | Primary Focus | Key CI/CD & Observability Capabilities | License |
+|:---|:---|:---|:---|
+| 📊 **[grafana/grafana](https://github.com/grafana/grafana)** [![GitHub Stars](https://img.shields.io/github/stars/grafana/grafana?style=social&color=white)](https://github.com/grafana/grafana/stargazers) | **Unified Observability Dashboards** | Visualizes CI/CD Prometheus metrics, runner utilization, DORA KPIs, and OpenTelemetry traces from Tempo/Jaeger. | AGPL-3.0 |
+| 🔥 **[SigNoz/signoz](https://github.com/SigNoz/signoz)** [![GitHub Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers) | **OpenTelemetry-Native APM** | Self-hosted ClickHouse-backed APM for ingesting OpenTelemetry `cicd.*` pipeline traces, logs, and build step flamegraphs. | MIT |
+| 🔎 **[jaegertracing/jaeger](https://github.com/jaegertracing/jaeger)** [![GitHub Stars](https://img.shields.io/github/stars/jaegertracing/jaeger?style=social&color=white)](https://github.com/jaegertracing/jaeger/stargazers) | **Distributed Tracing Platform** | CNCF graduated distributed tracing backend used to inspect multi-stage CI/CD pipeline waterfalls and job dependencies. | Apache-2.0 |
+| ⏱️ **[grafana/tempo](https://github.com/grafana/tempo)** [![GitHub Stars](https://img.shields.io/github/stars/grafana/tempo?style=social&color=white)](https://github.com/grafana/tempo/stargazers) | **High-Scale Trace Backend** | Cost-effective, object-storage-backed OpenTelemetry trace store for long-term CI/CD build trace retention. | AGPL-3.0 |
+| 🌊 **[apache/incubator-devlake](https://github.com/apache/incubator-devlake)** [![GitHub Stars](https://img.shields.io/github/stars/apache/incubator-devlake?style=social&color=white)](https://github.com/apache/incubator-devlake/stargazers) | **Dev Data Lake & DORA Metrics** | Aggregates GitHub Actions, GitLab CI, Jenkins, and Jira data into standardized DORA and engineering velocity dashboards. | Apache-2.0 |
+| 🔑 **[GoogleCloudPlatform/fourkeys](https://github.com/GoogleCloudPlatform/fourkeys)** [![GitHub Stars](https://img.shields.io/github/stars/GoogleCloudPlatform/fourkeys?style=social&color=white)](https://github.com/GoogleCloudPlatform/fourkeys/stargazers) | **DORA Four Keys Pipeline** | Event-driven data pipeline (Cloud Run + BigQuery) measuring Deployment Frequency, Lead Time, CFR, and MTTR. | Apache-2.0 |
+| 🛠️ **[middlewarehq/middleware](https://github.com/middlewarehq/middleware)** [![GitHub Stars](https://img.shields.io/github/stars/middlewarehq/middleware?style=social&color=white)](https://github.com/middlewarehq/middleware/stargazers) | **Open-Source DORA & PR Analytics** | Self-hosted engineering intelligence platform tracking DORA metrics, PR cycle times, and CI/CD bottlenecks. | Apache-2.0 |
+| 🦊 **[mvisonneau/gitlab-ci-pipelines-exporter](https://github.com/mvisonneau/gitlab-ci-pipelines-exporter)** [![GitHub Stars](https://img.shields.io/github/stars/mvisonneau/gitlab-ci-pipelines-exporter?style=social&color=white)](https://github.com/mvisonneau/gitlab-ci-pipelines-exporter/stargazers) | **Prometheus CI Exporter** | Exports GitLab CI/CD pipeline, job, and runner queue metrics to Prometheus for real-time alerting and SLOs. | Apache-2.0 |
+| 📡 **[equinix-labs/otel-cli](https://github.com/equinix-labs/otel-cli)** [![GitHub Stars](https://img.shields.io/github/stars/equinix-labs/otel-cli?style=social&color=white)](https://github.com/equinix-labs/otel-cli/stargazers) | **CLI OpenTelemetry Span Emitter** | Lightweight CLI for instrumenting shell scripts, Makefiles, and CI/CD pipeline steps with OTLP trace spans. | Apache-2.0 |
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Whether you want to add a new CI/CD observability platform, OpenTelemetry exporter, DORA metrics tool, or update pricing/star counts, please open a Pull Request or submit an Issue.
+
+---
+
+## 📄 License
+
+This repository is licensed under the [MIT License](LICENSE).
