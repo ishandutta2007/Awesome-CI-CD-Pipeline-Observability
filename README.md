@@ -9,6 +9,7 @@
 [![GitHub Forks](https://img.shields.io/github/forks/ishandutta2007/Awesome-CI-CD-Pipeline-Observability?style=for-the-badge&color=blue)](https://github.com/ishandutta2007/Awesome-CI-CD-Pipeline-Observability/network/members)
 [![Contributions Welcome](https://img.shields.io/badge/Contributions-Welcome-brightgreen?style=for-the-badge)](CONTRIBUTING.md)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](LICENSE)
+<a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 
 </div>
 
@@ -157,6 +158,22 @@ Below is a detailed comparison of commercial CI/CD Pipeline Observability, Flaky
 | 🛠️ **[middlewarehq/middleware](https://github.com/middlewarehq/middleware)** [![GitHub Stars](https://img.shields.io/github/stars/middlewarehq/middleware?style=social&color=white)](https://github.com/middlewarehq/middleware/stargazers) | **Open-Source DORA & PR Analytics** | Self-hosted engineering intelligence platform tracking DORA metrics, PR cycle times, and CI/CD bottlenecks. | Apache-2.0 |
 | 🦊 **[mvisonneau/gitlab-ci-pipelines-exporter](https://github.com/mvisonneau/gitlab-ci-pipelines-exporter)** [![GitHub Stars](https://img.shields.io/github/stars/mvisonneau/gitlab-ci-pipelines-exporter?style=social&color=white)](https://github.com/mvisonneau/gitlab-ci-pipelines-exporter/stargazers) | **Prometheus CI Exporter** | Exports GitLab CI/CD pipeline, job, and runner queue metrics to Prometheus for real-time alerting and SLOs. | Apache-2.0 |
 | 📡 **[equinix-labs/otel-cli](https://github.com/equinix-labs/otel-cli)** [![GitHub Stars](https://img.shields.io/github/stars/equinix-labs/otel-cli?style=social&color=white)](https://github.com/equinix-labs/otel-cli/stargazers) | **CLI OpenTelemetry Span Emitter** | Lightweight CLI for instrumenting shell scripts, Makefiles, and CI/CD pipeline steps with OTLP trace spans. | Apache-2.0 |
+
+---
+
+## 📈 Star History
+
+[![Star History Chart](https://www.star-history.com/svg?repos=ishandutta2007/Awesome-CI-CD-Pipeline-Observability&type=date&legend=top-left)](https://www.star-history.com/#ishandutta2007/Awesome-CI-CD-Pipeline-Observability&type=date&legend=top-left)
+
+---
+
+## 💖 Support
+
+Thank you for exploring **Awesome CI/CD Pipeline Observability**! 🙏 If you find this curated list helpful, please consider:
+- ⭐ **Starring** this repository
+- 🍴 **Forking** and contributing new tools or updates
+- 📢 **Sharing** it with your team and engineering community
+- ☕ **Buying me a coffee** via the [GitHub Sponsors Dashboard](https://github.com/sponsors/ishandutta2007)
 
 ---
 
